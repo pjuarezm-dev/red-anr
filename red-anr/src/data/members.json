@@ -82,5 +82,41 @@
     "title": "Alma de Colmena",
     "link": null,
     "certified": false
+  },
+  {
+    "src": "images/logos/abejas_luci.png",
+    "title": "Abejas Luci",
+    "link": null,
+    "certified": false
+  },
+  {
+    "src": "images/logos/apilom.png",
+    "title": "Apilom Talca",
+    "link": null,
+    "certified": false
+  },
+  {
+    "src": "images/logos/colmenares_fe.png",
+    "title": "Colmenares Fe",
+    "link": null,
+    "certified": false
+  },
+  {
+    "src": "images/logos/flor_de_norte.png",
+    "title": "Sintrobees - Flor de Norte",
+    "link": null,
+    "certified": false
+  },
+  {
+    "src": "images/logos/origen_tagua_tagua.png",
+    "title": "Origen - Tagua Tagua",
+    "link": null,
+    "certified": false
+  },
+  {
+    "src": "images/logos/sagrada_miel.png",
+    "title": "Sagrada Miel",
+    "link": null,
+    "certified": false
   }
 ]
