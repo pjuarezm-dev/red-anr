@@ -8,22 +8,26 @@ import { Download, Award, Users, Network, Star  } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious} from "@/components/ui/carousel"
 
-import heroSlidesData from '@/data/heroSlides.json';
+import heroSlidesJson from '@/data/heroSlides.json';
+import type { HeroSlide, HeroIcon } from '@/types/heroSlide';
+
+const heroSlidesData = heroSlidesJson as HeroSlide[];
 
 export const HeroSection = () => {
   const handleDownload = () => {
-    window.open('https://drive.google.com/file/d/1KYNxkXAtS9uI8fhaZjSNjShyJ855uHdf/view', '_blank');
+    window.open('https://drive.google.com/file/d/1KYNxkXAtS9uI8fhaZjSNjShyJ855uHdf/view', '_blank', 'noopener,noreferrer');
     toast.success("Descarga iniciada", {
       description: "El documento de estándares se está abriendo"
     });
   };
 
-  const getIcon = (iconName: string) => {
-    const icons = { Award, Users, Network, Star };
-    return icons[iconName as keyof typeof icons];
-  };
+  
+  const icons = { Award, Users, Network, Star };
+  const getIcon = (iconName: HeroIcon) => {
+  return icons[iconName] ?? Star;
+};
 
-  const renderSlideContent = (slide: any) => {
+  const renderSlideContent = (slide: HeroSlide) => {
     switch (slide.type) {
       case 'launch':
         return (
